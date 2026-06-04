@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "linas",
+    "name": "Linas",
     "slug": "linas",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "09862923-2d32-4a7b-8028-b8b1787858e2"
+      }
+    },
+    "owner": "asthapit38"
   }
 }
